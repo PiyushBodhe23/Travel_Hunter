@@ -1,87 +1,595 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
 <title>Nashik - Maharashtra Tourism</title>
+
 <link rel="stylesheet" href="nashik.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+<!-- PREMIUM NAVBAR -->
+
 <nav class="navbar">
-    <h2 class="logo">MahaTour</h2>
-    <a href="index.html" class="back">← Back</a>
+
+    <a href="index.html" class="logo">
+
+        <i class="fa-solid fa-mountain-sun"></i>
+
+        <span>MahaTour</span>
+
+    </a>
+
+    <div class="nav-links">
+
+        <a href="#about">About</a>
+
+        <a href="#places">Places</a>
+
+        <a href="#activities">Activities</a>
+
+        <a href="#travel">Travel Info</a>
+
+    </div>
+
+    <a href="index.html" class="back-btn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back
+
+    </a>
+
 </nav>
 
 <!-- HERO -->
+
 <header class="hero">
-    <div class="hero-content">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content" data-aos="fade-up">
+
+        <span class="hero-tag">
+
+            🍇 Wine Capital Of India
+
+        </span>
+
         <h1>Nashik</h1>
-        <p>Wine Capital & Spiritual City</p>
+
+        <p>
+            Spiritual City & Vineyard Paradise
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#places" class="btn">
+                Explore Nashik
+            </a>
+
+            <a href="#travel" class="btn secondary-btn">
+                Travel Guide
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h3>3M+</h3>
+                <p>Population</p>
+            </div>
+
+            <div>
+                <h3>4.8</h3>
+                <p>Tourist Rating</p>
+            </div>
+
+            <div>
+                <h3>50+</h3>
+                <p>Attractions</p>
+            </div>
+
+        </div>
+
     </div>
+
 </header>
 
 <!-- ABOUT -->
-<section class="section">
-    <h2>About Nashik</h2>
-    <p>
-        Nashik is one of the holiest cities in India and also the wine capital.
-        Known for temples, vineyards, and scenic beauty, it offers a perfect
-        blend of spirituality and modern tourism.
-    </p>
+
+<section id="about" class="section">
+
+    <div class="section-title">
+
+        <span>ABOUT CITY</span>
+
+        <h2>Discover Nashik</h2>
+
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <p>
+                Nashik is one of India's holiest cities
+                and a famous wine tourism destination.
+            </p>
+
+            <p>
+                Known for temples, ghats, vineyards,
+                mountains and scenic beauty, Nashik
+                blends spirituality with modern tourism.
+            </p>
+
+            <div class="info-cards">
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span>Nashik, Maharashtra</span>
+
+                </div>
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-wine-glass"></i>
+
+                    <span>Wine Tourism</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439"
+            alt="Nashik City">
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- PLACES -->
-<section class="section alt">
-    <h2>Top Places to Visit</h2>
+
+<section id="places" class="section alt">
+
+    <div class="section-title">
+
+        <span>TOP DESTINATIONS</span>
+
+        <h2>Places To Visit</h2>
+
+    </div>
+
+    <div class="grid" data-aos="fade-up">
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse4.mm.bing.net/th/id/OIP.Lezc_7ilKLEo4sGWp8ovsAHaEK?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Trimbak</span>
+
+                    <span>⭐ 5.0</span>
+
+                </div>
+
+                <h3>Trimbakeshwar</h3>
+
+                <p>
+                    Sacred Jyotirlinga temple
+                    dedicated to Lord Shiva.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.NJ69B3WYM7L5rEPRJmEj4AHaEK?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Gangapur</span>
+
+                    <span>⭐ 4.9</span>
+
+                </div>
+
+                <h3>Sula Vineyards</h3>
+
+                <p>
+                    India's most famous wine tourism
+                    destination.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.8vCNhNbjQEgRY2X3yj_bNAHaFb?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Nashik City</span>
+
+                    <span>⭐ 4.8</span>
+
+                </div>
+
+                <h3>Godavari Ghats</h3>
+
+                <p>
+                    Spiritual riverfront with temples
+                    and evening aarti.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACTIVITIES -->
+
+<section id="activities" class="section">
+
+    <div class="section-title">
+
+        <span>EXPERIENCES</span>
+
+        <h2>Things To Do</h2>
+
+    </div>
+
+    <div class="activities-grid">
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-wine-glass"></i>
+
+            <h3>Wine Tasting</h3>
+
+            <p>
+                Enjoy premium vineyard tours and tasting.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-place-of-worship"></i>
+
+            <h3>Temple Visits</h3>
+
+            <p>
+                Explore ancient temples and spiritual sites.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-mountain-sun"></i>
+
+            <h3>Nature & Hills</h3>
+
+            <p>
+                Visit scenic mountains and green landscapes.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-camera"></i>
+
+            <h3>Photography</h3>
+
+            <p>
+                Capture beautiful ghats and sunsets.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRAVEL INFO -->
+
+<section id="travel" class="section alt">
+
+    <div class="section-title">
+
+        <span>TRAVEL GUIDE</span>
+
+        <h2>Essential Information</h2>
+
+    </div>
+
+    <div class="travel-grid">
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <h3>Best Time</h3>
+
+            <p>
+                October to March
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-train"></i>
+
+            <h3>How To Reach</h3>
+
+            <p>
+                Road and Railway
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-hotel"></i>
+
+            <h3>Stay</h3>
+
+            <p>
+                Resorts, hotels and vineyard stays
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOD -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span>LOCAL FOOD</span>
+
+        <h2>Famous Foods Of Nashik</h2>
+
+    </div>
 
     <div class="grid">
 
         <div class="card">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.Lezc_7ilKLEo4sGWp8ovsAHaEK?pid=Api&P=0&h=180">
-            <h3>Trimbakeshwar</h3>
-            <p>Famous Jyotirlinga temple.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.3AQo4AwwG5hKlN5K_nzWEQHaFj?w=242&h=182&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Misal Pav</h3>
+
+                <p>
+                    Nashik style spicy Maharashtrian dish.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse1.mm.bing.net/th/id/OIP.NJ69B3WYM7L5rEPRJmEj4AHaEK?pid=Api&P=0&h=180">
-            <h3>Sula Vineyards</h3>
-            <p>Popular wine tourism destination.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.lnbl0yCEtvhXkNXTIRLjxAHaE7?w=249&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Fresh Grapes</h3>
+
+                <p>
+                    Nashik is famous for grape farming.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse1.mm.bing.net/th/id/OIP.8vCNhNbjQEgRY2X3yj_bNAHaFb?pid=Api&P=0&h=180">
-            <h3>Godavari Ghats</h3>
-            <p>Spiritual and scenic riverfront.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.ZmZu-jz4qIrF-VB2A3bYvgHaLH?w=115&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Vada Pav</h3>
+
+                <p>
+                    Popular Maharashtrian street snack.
+                </p>
+
+            </div>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- ACTIVITIES -->
-<section class="section">
-    <h2>Things to Do</h2>
-    <ul class="list">
-        <li>🍇 Wine tasting tours</li>
-        <li>🛕 Visit temples</li>
-        <li>🌄 Explore hills & nature</li>
-        <li>📸 Photography at ghats</li>
-    </ul>
-</section>
+<!-- TESTIMONIALS -->
 
-<!-- INFO -->
-<section class="section alt">
-    <h2>Travel Info</h2>
-    <p><strong>Best Time:</strong> October to March</p>
-    <p><strong>How to Reach:</strong> Road, Rail</p>
+<section class="section testimonials alt">
+
+    <div class="section-title">
+
+        <span>REVIEWS</span>
+
+        <h2>Traveler Reviews</h2>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="activity-card">
+
+            <p>
+                "Sula vineyards were absolutely beautiful."
+            </p>
+
+            <h3>- Rahul Sharma</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Peaceful temples and scenic nature everywhere."
+            </p>
+
+            <h3>- Sneha Patil</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Perfect destination for wine and spirituality."
+            </p>
+
+            <h3>- Amit Verma</h3>
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- FOOTER -->
+
 <footer class="footer">
-    <p>© 2026 Maharashtra Tourism</p>
+
+    <div class="footer-content">
+
+        <h2>MahaTour</h2>
+
+        <p>
+            Explore Nashik Like Never Before
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-facebook"></i>
+
+            <i class="fa-brands fa-x-twitter"></i>
+
+            <i class="fa-brands fa-youtube"></i>
+
+        </div>
+
+    </div>
+
 </footer>
+
+<!-- TOP BUTTON -->
+
+<button id="topBtn">
+    ↑
+</button>
+
+<!-- SCRIPT -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+const topBtn =
+document.getElementById("topBtn");
+
+window.onscroll = function(){
+
+    if(document.documentElement.scrollTop > 300){
+
+        topBtn.style.display = "block";
+
+    }else{
+
+        topBtn.style.display = "none";
+    }
+
+};
+
+topBtn.onclick = function(){
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+};
+
+</script>
 
 </body>
 </html>

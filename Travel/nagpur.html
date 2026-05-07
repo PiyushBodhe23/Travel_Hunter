@@ -1,87 +1,596 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
 <title>Nagpur - Maharashtra Tourism</title>
+
 <link rel="stylesheet" href="nagpur.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+<!-- PREMIUM NAVBAR -->
+
 <nav class="navbar">
-    <h2 class="logo">MahaTour</h2>
-    <a href="index.html" class="back">← Back</a>
+
+    <a href="index.html" class="logo">
+
+        <i class="fa-solid fa-mountain-sun"></i>
+
+        <span>MahaTour</span>
+
+    </a>
+
+    <div class="nav-links">
+
+        <a href="#about">About</a>
+
+        <a href="#places">Places</a>
+
+        <a href="#activities">Activities</a>
+
+        <a href="#travel">Travel Info</a>
+
+    </div>
+
+    <a href="index.html" class="back-btn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back
+
+    </a>
+
 </nav>
 
 <!-- HERO -->
+
 <header class="hero">
-    <div class="hero-content">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content" data-aos="fade-up">
+
+        <span class="hero-tag">
+
+            🍊 Orange City Of India
+
+        </span>
+
         <h1>Nagpur</h1>
-        <p>The Orange City of India</p>
+
+        <p>
+            The Geographical Heart Of India
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#places" class="btn">
+                Explore Nagpur
+            </a>
+
+            <a href="#travel" class="btn secondary-btn">
+                Travel Guide
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h3>4.8</h3>
+                <p>Tourist Rating</p>
+            </div>
+
+            <div>
+                <h3>20+</h3>
+                <p>Tourist Attractions</p>
+            </div>
+
+            <div>
+                <h3>5M+</h3>
+                <p>Visitors Yearly</p>
+            </div>
+
+        </div>
+
     </div>
+
 </header>
 
 <!-- ABOUT -->
-<section class="section">
-    <h2>About Nagpur</h2>
-    <p>
-        Nagpur is known as the geographical center of India and is famous
-        for its oranges. It is a growing city with cultural heritage,
-        wildlife nearby, and modern infrastructure.
-    </p>
+
+<section id="about" class="section">
+
+    <div class="section-title">
+
+        <span>ABOUT CITY</span>
+
+        <h2>Discover Nagpur</h2>
+
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <p>
+                Nagpur is one of Maharashtra's fastest
+                growing cities known for oranges,
+                modern infrastructure and cultural heritage.
+            </p>
+
+            <p>
+                Located at the geographical center
+                of India, Nagpur is also famous for
+                wildlife tourism and spiritual landmarks.
+            </p>
+
+            <div class="info-cards">
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span>Nagpur, Maharashtra</span>
+
+                </div>
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-lemon"></i>
+
+                    <span>Orange City</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+            alt="Nagpur City">
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- PLACES -->
-<section class="section alt">
-    <h2>Top Places to Visit</h2>
+
+<section id="places" class="section alt">
+
+    <div class="section-title">
+
+        <span>TOP DESTINATIONS</span>
+
+        <h2>Places To Visit</h2>
+
+    </div>
+
+    <div class="grid" data-aos="fade-up">
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse3.mm.bing.net/th/id/OIP.hSNOyqHqnT9VCkMiCZRD1gHaEo?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Central Nagpur</span>
+
+                    <span>⭐ 5.0</span>
+
+                </div>
+
+                <h3>Deekshabhoomi</h3>
+
+                <p>
+                    Historic Buddhist monument and
+                    spiritual landmark of India.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.JiNPFmnw6qxFL4ANZ58S7gHaFj?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 West Nagpur</span>
+
+                    <span>⭐ 4.8</span>
+
+                </div>
+
+                <h3>Ambazari Lake</h3>
+
+                <p>
+                    Beautiful lake and garden
+                    perfect for relaxing evenings.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse3.mm.bing.net/th/id/OIP.nc9yZ-LmhxB24Ny_dv_x6QHaFj?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Pench Area</span>
+
+                    <span>⭐ 4.9</span>
+
+                </div>
+
+                <h3>Pench National Park</h3>
+
+                <p>
+                    Wildlife safari destination known
+                    for tigers and forests.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACTIVITIES -->
+
+<section id="activities" class="section">
+
+    <div class="section-title">
+
+        <span>EXPERIENCES</span>
+
+        <h2>Things To Do</h2>
+
+    </div>
+
+    <div class="activities-grid">
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-lemon"></i>
+
+            <h3>Orange Markets</h3>
+
+            <p>
+                Taste and shop famous Nagpur oranges.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-place-of-worship"></i>
+
+            <h3>Spiritual Sites</h3>
+
+            <p>
+                Visit temples and Buddhist monuments.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-paw"></i>
+
+            <h3>Wildlife Safari</h3>
+
+            <p>
+                Explore nearby forests and wildlife parks.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <h3>Shopping</h3>
+
+            <p>
+                Enjoy local shopping and markets.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRAVEL INFO -->
+
+<section id="travel" class="section alt">
+
+    <div class="section-title">
+
+        <span>TRAVEL GUIDE</span>
+
+        <h2>Essential Information</h2>
+
+    </div>
+
+    <div class="travel-grid">
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <h3>Best Time</h3>
+
+            <p>
+                October to March
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-plane"></i>
+
+            <h3>How To Reach</h3>
+
+            <p>
+                Air, Rail & Road Connectivity
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-hotel"></i>
+
+            <h3>Stay</h3>
+
+            <p>
+                Hotels, resorts and city stays
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOD -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span>LOCAL FOOD</span>
+
+        <h2>Famous Foods Of Nagpur</h2>
+
+    </div>
 
     <div class="grid">
 
         <div class="card">
-            <img src="https://tse3.mm.bing.net/th/id/OIP.hSNOyqHqnT9VCkMiCZRD1gHaEo?pid=Api&P=0&h=180">
-            <h3>Deekshabhoomi</h3>
-            <p>Important Buddhist monument.</p>
+
+            <img src="data:image/webp;base64,UklGRkorAABXRUJQVlA4ID4rAAAw8QCdASqwAfMAPp1Em0klpCKkKpOdELATiWRqXciSEmAko69m5TNv2vzO9p/jXut+u/geLxRjD+3I3nQ/cj1QvN139joY/Wlxm2XmbhuyN4vlT5B/YznvUH/rto5PI/+xDeh0PhtolByMiY62YdZ5fiYWNDGXAWnVFrK8UR7DpiJ/INRY2fOsFqzf06F/372sZFFgZ2kCO4n04yDxp4GK4bgpp9tIUUWFqMvUMN6a8WAgZDyzK2URonT68FvevvpQ4QblfOxrbuxA97m7a4TJVgtygS2zbNLWE26U55L7ZSS+qsbIfbQJLfV2wojoPzXXtPhH+NfYsZdSpj5c2PEDGXZi3tGbwX/M/B0WoaUWbojjFY0Vei6yoCFgrXdE/Ts02z0uXyoLdjrqA8wg34hdZKaeC/SE8L9oNbykWeVUkZcC+MfGGetLbsfXiwd1kynE1F9j72QaW5iHqYUIG4TIweblzVH/FLqio+cshMfqM8sGiU5vbpX7whOAoaUBhopiI4UjH97+YLnbwnHGfHJlgR3R0vLlJu4BAKHnXOs+nz5jakvjcbTmYs88YCg2/sfOlesKZcePQ3GzuB+8VY3iIOQFbuIfrZLIjSbikuubcg+n5Ye9UYsu53ttyl54LDRxEfBD4iHaS3imCP3sE/Im6QbizpZ+wCSLdG59L4wzz4fgVVvVqOhxDX6RXHXq8yemj2KQQHUjXGkDO6ek7f8btDV/5dgE79j2nlM4+9wTRGcwJZ2WqUb7ZKEtdxF6rVesTDx+mFdhcQDqem1Czp/j0Hdfna9Y3/dCpOPf5oO64ABQb6KTbUBaexgKP3BEmRUAHcq5Rb5XXonORh5+9IQ+jgELawdbsMKpGBla705KU6tTuepIXkMJzk0tRWqNQqtvxZbbU76c+mBq/XtE3v80ihUafmkz5ODfWvuxpVr1aA9k3EhHg0Urd2XKuoNgcBiaUCQFyGDcghfNvJnWMt2btIkhgED3iutAaNIRfvrtG9knIYDB8VPXwZg4YXGwVr0m/5Kt6p7iuvw/K3i/Mk16uZft9nKAcSTYdtpIuX4YaAUmx7EG5NFahdvXF41tJDqiOFGHcOF6PB/ebsTrfR6i+A6c9l7a4heahW+p3OBMurFCBpfaffE5g2VOoUh1Bw9+/304jU8M/ythnNBVVyhy1CHGyxyPY1k7qTAWVkV4wL9B/8G3mY3Hxt3VhURFsQEd79JHrDtu/fjxo5z0GBztJnXBv7kHfvfJtPeP3u7AUQb2XsKUpF8YGJlomkq5eXdo96nmZvHf25b2MMNQPbIv93d2FiO11I/YArsCUQeiTyH0wL5EGYFCQkmc3nqQh4XO+UxZNQ5DD97YC8dke5sO4zcZJI7JvIkUj48dgwTBbHLAaL+qCLAQ+4MWOYVOMk5TZtyppje701rdcHl4JoiUnleHyZ2D53QXVhuLbfeGIqJtxFrxIEOEiL1RN+wve2FPOO+C5yUSN0RGEZV2/9q/B//jSwyL8tKNqwb7z2A+8aY2T7K75y0Y5ijGPDZ0fe1tNV/YwPcsYWIBB40jlWpWz01NGPKujEQ6CRbpSM4vUZEav7TsrxtiKIqm5UxwhNIOvC+7YzJs4kQ4kv9cQgDGFqN9AwSQLVKj7hdIy3J+dxv9ekzguYDRAWEBuWg/gJIThK+LvQ9MMjiVq+u2IGH8bfpOStNzdTNoDth5/ifVEYY0j9kgVspD5ysmn/V10mQF1IjCSaQXx5RRTjdLLFKeA95FqeHyhQZYWMe6/QQcIYt2FI9v3L2qJ630LBkDQriOYIFZzBx3SE1H22BMrKvj+UAcmFDeKRY/pDQqXBMRyOVzJjfssojrtiJEO2O01xeiB0ORHlnhYIsa+tZDwBUS5v+1GhXjf9GatHD3FqkjW/xKPx+BwEmcC3aoGhXoAEwCnUKNV/Qocv81PkfzKClaeHZ7zrNOC+TMb+jxmM5r+1fgCZNHsmxetHWvz6Ql9Q+EU7ga+ZWLsZ7Wv9ozR+1dJhGWDFyULObwHui2o3YMyEHRsFTcm03HhdsQjFLi5kkBQIcnBoc8nIpl/J4SThKZQkrGVptxf17aPlhv/4qnNJAMvdwYjAbkDTsCXVJLTshrX0mdVS9Ml9OFxqA5Ccl8pQsnzo146BfjR8dcIqWfBjqQa2gzC0fpZBKkkfZFvRYDodlwc+bf7jm4P90tMX8SbD26kLd+rxR00GbGiOeXgUA39tHppiEFkqk6+FC2r7Ks95MhPtcECsxTDfmactkgZXfXTLUb04gxP0nou8rup/Sg9i7te2atYTcHVAmL43Sp4B+o88m+U0YYLMf/ZdhxgIGeBOM7cS/Skawo2A2py//998bn8pGLawtRxp/uDPKHE0plMdrk43tvFQt+7xls40UuJjDMuyF+6RuBFSheOJrSNZoN6e+xiHzSwlq1KkZD2dEuf9mnI/Vf3QbX5cq6mx21WACHrQ9k8up7f+sAiu6ZlPpQcY/W5WJCYl6izTM8GltZ1BlTPi+fE9AqtFqpqsNig0hVIcLT4xrScUcqf5v2enY81jCpczKIVNagy8cyN5rm6tt++9zpIzz/216GVgAA+tvS9gp3s7EsrUAXwriQq+BPhyOO5o+lP/1pgJHUMF+iv95HRT/nA6BfGv53ZQNhTmMebQHy/ETtyU2QMrTrl1GgLlBqvjPQPAFfCEZheUYSfWbZw20tuPizUmoZrT43UmwpAgFsvtAo2kv3jw/1WpigfmiiyjChrl/+6yX3B+9O1BzL6A8llOh/sokDbxliaF70Vj/CQy+LIc7sMwMPcpdQR/COYuytqbZBI3Ox1bHevJ7zzHimBWeHt1mZ+QLBTliF6OawZsePU8G/zGb+oxoZKNEFLrVxwNVH9MAEzIxq0jyEKy0enmEZA5bClm67z0LmM4iEYdrwKHj5kEtwi+feCRHKVtcRp8NnTaVMVDxSNHWhXyb301RBpL3BNPMzH6ZYjZsLeHdqTFB+LmEuL6wjzMPq3DXRR4ANgyVRRkzqu8Moyplrv5bl4b9hDf4IIYSDI26QZrX8iT9mj3z7ZMhE6Bm25VsmjdqzMqGVRlLt6y3rJAGUHfFt+6RZ9p0+1B+fK+JEEGlpaSle2Z4B9xJ5vgSBIJGJi946HuEXCoSJ8zxoQjHK5ns6nLSXp0k42DeibCZwGeQTsgdxD6cvGsWQmKMgyvQTDVBmku7HakK/gEFt89yDAoDyBdxHSHBwQTuxK8McrRidNENhJtoTT3fXk5iBH3iEfj5zWD1JF4KC0DlRQzMCmJiDQESUrhFHdgn7PpMsmDM01Dpxbf/ZDtscm5gB/BPVWyDYeB9fzVl95qwALhhql8p9VuMRqrxPPOnfMv/Yusj9U6WB5xiEDabUuIR2sJA6C1qrESpKBdxxgH4Ozx854kXw6K6hSuDyGobkkQJfYtzGzPR0Drix3S6agKVnN9vWpzCSZkp/sdzIcQZR/WDoWZRjsTD9BsQenOljyiIeufOExf5+Ex48wH1XSfebReanpR+LjoBRWmHHHAt0mXnrOYNSBF8LnDmy1K9zoP0eIqi/SekCLK54P0lSbPXNE4Szip+90qK/lgca7im/ZiV2Mxe3QEgfu22Nx4RbGvW4QmLoOVDb7L1MdpG66PfsTo6hbr0qf9wTka8h99dnRl6COBCC7kpVBPLGXZ/o+ApsxpXcEhOVDfzYV63Yc7n8sw1k+b/VDA0Ai+A1mOGuwrTQplUAuuk6X+5o9S7UpYtnepZfajJslDWkX0hQarV7pPRkrCELa8yi+w0WeTL72154g3tnzVhsEQCG2NUS8s+CkJ9Bc2nI7dod+sxqfdp4LaKKgfVYFKk9qm/xxOMlAetegWgBM3GD2xvGVlgWnxjp9zvMu5ktks5REkmpHiNYYRytaF1VIBQda9QBOklOsVt2pVETsg1opqiVGMFXy1yZMG2q8Ou8rCLPdogDA7aH5mWcOuJqSolyez/bAMmTQqaSGvtKhn3q3r/p7+WXCFn/ErV7JNOo7z4GiYcjLKByUjbEVQqUPNBA6KoazyxjKA8CEk9ti7Xda5+d/GOaPJV4canXl67Dy2CLI5E3UDl82oj+cqNO2EPpSYoeHS63X4cwciH94an/K+dUHE9s7Ap5REhY63BX3rbjmLWAJBr1th0FypJZ5HBAgn1xjrlp6hCWHzTF96em6/q1LplB26A6zO+zUkL4Wfg6z40pCvG6zbnUXACgTfo//BhiMHR6tU4dUOMai6JSqgZY8ikXZfEVHXKUkEpq8xUUqMyghgFnJwZ4jpkgyXpgcBZzsOlgBe1KlKMrexiZEjIinZfQ0k3TGyPh0+Sntzf16g2QcHmaHWCIJOXsLtRdmTAun1JfE0vueK6Xqc1Dg8kaF8ryelswEfa+Lk2RUbt7RJOsMwKE5S/4mBV25P2UWdul8/b68X5D9E12TvYfKKK0Myv2hnOHoNyIRUHYR1M2odebsJDPV8kaUos3EgVgLj4IDU2Pnh68KYitHwNdw6ORcDfgdxWejUEo6NOP+LhG4yhKL7x5KeQPE7LS2lVjZocG6PeCUBjSZCart9SGUufnjVHVDhb6EcZlNFLEcUPgdWUw1uA3NRp8WTCW/7xI3Ru6kRcKzh6h9kGCPZlL+RF70q+I461UsBQz+IQV0tLCsHWXyQc0goKGGuHqRJlIU7tZ+JTXLwPdQVR5Yjk0RfwIN1A5fJZA/6HzYhlOhD9ZVob5ghTup3//232v5gmU6p2WFqNmLYVbCl7jWBCg79gVDLfIn+LF/vk/Dx97hvNlVXT3UffLqUXvgjHfhEYlAaQ6XzOzaiiZoxuUq63yKIdlfSl96p9o/7U5nlRL/sqE20un+o1pWWoDmjuKtCdTcJquViqNHCaX1NJvhaHkkZcopLlKa/ORR3+ikNPkZ7BjN4CSzCZuBydTazun3qi5bxjfjBMFnZAQxymNfv3jpqazuYYJJR3/a6ALaHyAKo9MrTnvIIh/tZEAwsDzB5GnkDJBsUvARDwjZZfQkm4y6BfdcGlhvbqL5N1pZQVJCvrPEHQ6+ZQdAWE4z9kFxXq6SfKM2zhRekY0AjgYpI9Dvn0UTolW67Vfq5ebRRJ0bjypwkD7Neist6CG95/CCVEl7+nVM057SBm3X0WddZt92/9Oms+yPh27X1eoUoY4l6KVArGFn/Rv5jWfBuX+DvVO4YOcorgAdzr7sv46yTsdADFeaQCtmfaeBYrceZE6R/rY3k37RjtJ64EES4rCys2qfzgI6vf0/uZfo9zisq6OUveMkgZE4NXWnBNv0z3VeAaVNbrFAlJafYtoWD2F8/W2mQIFsgHktFJmJq7IJbHmf0UJJ9QORhaN1k+IkEuOLhS5x4OAYCgBIBkIogf57cmSlDc3rFziKNo2FCzPaUG4yc1/EUj5FBDdhm3qLEMwRx7ws5/8ho5HbEvKXSGTPvyRC7QHCAw7vdSNOfk2ksTIAVA+2cnmIq3gYJXA1+jnB7GjY2K6xxRqQiEDDURtIGzplTYAhl/7LGHWFhOdbTF2P1/c8rGtt2uPMEiV92rriZKPBmplnjBsrOk+4WkC06HbSTBLSQadBUpe+FIpBkIUkNdS74rVbBitxVP8MZwLepDvYgg+F027X7iyjv4i69POeQNlVtIrusvecWRZdfbGDv3teFJANrrYms1b072HhTJwHUH/Uo+CpT5A4ZUYySnYkVlgGE1TmdAZav5h2dg/NAd7oUDOeUWEABlDvx/rv0ofGs1zBGUEvOt8mzLP7OsK58WXigb8DFlHIZsDjTw5iSJ/84FiRTyo1vnAyiVgN4q0bljPLiszLTJ9m/KPki33OMw2TXcOEx2xbtV6LjOZ8mSwKGoGxy1CD6aJrpDeVIBHRWPG7PBQOfTRO2opxvl2ONEtfSuKAAH5pOcjj/Vdede+JidmSP7tNAPMsb2323g/tglpHeBewPFn4hw8eqVGPlqcDxdBoS5GpwrPu7cu7y2gVAMzfek9hkd8SfiiCsbSCV14oWLi36FgEiYKngNrjFzec1Rvxh9KyY3AG0yvxEIluorTwdMtaBf76Jl8Gg5vS2I532ItudAylsIKr/3Wf3Umg0KvFhyhDnziMy4q4A+nnkSUP+aIBuEjrm3CmiqDtk1DTGdpB7T0+sqlOA5PhmDokuSGWEkE8t5sFFg4wyagnrCHq6EuM0tvdK6Z7+wRDDZB9FCq9tJxR+19maRxEav2In9X2+cJsYYohnzA114nlUqcRT68EcJW0UWHeJuRfxPLILJr8fiNuD77JdcJFfeOIBjzJI6MWMKhvmSVOaocvcXNgqE+IVgnaXBfJi4YBMC/8nsAp+HSGprPZ9CRiQebbFw7C6yT3pbMWtIV3udpMvEoIltjrKKjsiFGLP8WZmY4BqMlTHG/Q4c8C5DJEQX6qQse8WujxDuHYEoc7WzzcGW/KbkfToF1KbJCLJUokZm6AJKoTtsefxptQ3XMQhRcIhtGfZE0jHL8T59HYe/QRGt9tYi0/i4ghbWCj6kk7RjAVg6b4AbTD3PbY8rMGqxUMsTQ3oPlheoF0qae+ALEz4lOBbPV+s1WK/68LWJE9JGT0cn0bGjTabEjjePkT+9g3wxQ0V+ufcEexwM5RB1uOElN6bSnf1dv1RNhCaeL9sctmTmKfw7iiJJ3RDGrKI6d70jhJYjnDppWitOrLHA0zhG3BPzB2hkKfiIzvviVx17+PPkTZwaMwqiv8Y4BvTpLtZwQLtZsI9g89S2o442c+9zy41d/4IlXClOiFdQikCYbrQfRDEGDp68ioeu+8X6EbJQ9KHlwn1CoGiyLEU7vHjIxD/sU0IByf+9CSLl9ujkjDwTkGsV/aivpRayhGaZSxty2xfCRbmS4Kv7AzDLCNQOSiveyZpfkQIaR1/hYErJjg9XCw3E/ZYfWQNk0tSopTDIPyWVOdpJ4/Ar2VHf4AoOUkkMs2+1UhBXkRyWgpUI9CcViFtiat2YAvPH3NyRsbtJ5q7faooSli12SzBztn3nARYlASG/2SX8j0m9OFNHeHpgRCYpj9q9QyZhPiWB8y6dBzSmbscQFso4aVy0a1HD2cKasGeUV1yJGmxCm7xoPr/dNakqI+EtSDJZ16OuBEch2zN2/gdoD+lO2SMa0Ox5yLF0w9n3basr1OT4vtvDmbz+fQhXDoRpKHvX3N2xDHGZQV8zgy3QnZjgjDPXTt0gQD96OXBO/8y+9Y7TONOkVpXGFPAUnsqfE60TauZidw8UrxiCJgYky+qCFQQllIEUOkZJiwE/0kASOXKgj/7KuMWhNZ1ZH7Syw45PWc4hk/Tt1hDkBT2fa0ZQO/+cDfVpJq6WcUsD01OaXG4Da7HiF1dB1eJyfgeL5DRY03tTXHXsQr1g7I2wY7sxC93DkMFPupySx/zzALhUw0VCf7+tWl54nnQvsjBuuIgispjaWQMjydLX2/Q7cRS+39xg4KQQmN9ml9q7MOXapapojVqS0HKKYZS056FWw+0NN5unZIltIHMgq7OkyenYBoeJU91iCBAAIv14/vthKobmsKDxW8pweIf8+m4uN/Y8IPA+xzpWvAqOBbpnmiisn0IljRR6Xd2ywmSwWPgQZckVPCJJZ2SY+RM5+skSB1dD3n6Lq92rzOxW3Sfx7KTGMwj1oOHfflT8bqOjpbTDsKVwU40dNhz49529TXDf+TdvObeC0ewb1sk4z5kO3pb3cd/5xtuAJ3Qp/2gMjOI4B4XD86bRVm8CtDgrFki6YNUUncrenws8MoNDzRVfnkSoFN7tXhSc6chugtfE12Twwsumn8NabkzMKfThEROV8FaB4ML7rSxFniGD2qOSFnJcEjOq3bRjmUx/3iUDgrS7DGrgD3VgYAcpdvjchzPXX1mdcQupbNr4j/664K1jxW/+pZUejBSF65XSFCSe8DC/X9DCYGq9pRDWrU2XE2J/KS5L0c2QvFvTB9L0hOIyxcXQFOlNMBfszp2YEAnZlTEx/LWoNQ3MmFuArUIkXBhc158PQnswElMBNFqnZXUarIFtY95cr/ZEeZzvOkk7DFRq2EENBBuo1J0SdfJcv3oGqhDLFbBoQSjl/cyWjviurge2byfDAieOEMbZD7ezPqiCOOmxjylocHV5LWB//8mwUD3By2WWd9L7xwTlM4m6VN7fPfOR1j1zeNWbhJ+JRJrdJEDvAbBkLy74I5WamTmwFKmkkw9pjsC+SfgtusdlZu64hK1K+YyazdMMrxhoA/fX7UQLCE8ZGvtdk9wZOlghV9E2fbqnujc9ngrvJ6e2x/oXKXIYYMLkpBetYJXDewGX5mw+/A3UxTmkf9TjJQncfLOmA7szyt9gCMUvHngLrUFaYgX7WNm3pr/6enqGTy7TZgJwaNslgckTdPnHgPUV+5hKISsCA0s14FC0pJs6/sziauUIeNPgr52hXpAexpjXot5kWtu3r6lBbDQaVopFGfFI0Jw7oH4Dp8lNUty6M1s4qoAuhI0BMBmkfs2EbtmV/EtAC+JF5EjqSDAHxxJlt0hXlSxSOjiEQLvEfsdgdappfA3GbKEY3f6J2McFN2XyfXKoLHrff/uaRVcldhbK1vQMExoY0GJnEo8ps0zyO9jfLId/w7u8lugZ986UTbTnKBLER+gWftK3qGpKF6bK9FEXuC011xfinRRjstEJZG7NEPHKC8Zml0nSK2+aJGzMyfERku68vsZ3wYs+hr1KxYOXpwgNnv92inMm93HsbS6pDNwwy1lxBHHIJjjNcATO9FY1zpg+3hDXrUS84QN9bKnxXSyRABls343mySH6dNu5prAprGv31U6ph/ZV0zHPN7bdjgeAW68vhCPx8B5WewfsIHysfepm2pJPdLFObeoNsGO0AKu0Rrf3CtrYHm2M09Xe6XPMg9L1idrJX8NP2wBNkW7AV9IDtxD0NPPEy5UYCKhlXc+w/UPGE4EkPmjGyA6GdllgYVoxHD9AiQUd2cU4Ih5Qi9bEP1n5gfToRHFwofJtbnc8vIMaRVN9F6AcpS1I51JXUrdK5rcxhtEBgY8Hm2PHEkx4FTL/C8abmjDT/U9hJjRg0LAVdIU490N701Hw3ADhOf04ybkarokbN+2XPU+h0b9PQqCEUWleejX81m62SWD4hSisYm6tcmm9xj0pwb9hl+gnRa460hDKajrt74lR+nKaq5PNnBQ2A2AamOXmAG2VJCaDBfGSPH9eNTga6TpfS6Dl6aTChGk3/APiPLmJoXnny3LYkywBHDJI6Y7hfv3TSq56EFPf2es265yMoLk0cE+ajsxRbK9n4yP85rtU90IK1KJ9PcL1vX2pWAHiAuFKdAfKxbbIGwOev7Qmzfjstah3foKCR7HqkrasoItsQ7+wpwHnE3L5h9CsjeeIGYied4OKA9HJcDfMoyqmq/1I6i9SiE+C54+kwu+tpS//6Hd5JtcMTG7SBgN8MBRbX+fr3ZnKVYmmKSx7kIycps2ze7sGYE1gNSEbodc03HhZoRRMlbnTRaIdYlgDLzlEDivbuyt63grZcW+qXsTRT24Y3P/LQIQ/SdUEZf/v9tA0dGmnq540O44twY12C+J7Xtx23yh08YXXEugkV4+/otU7RRbxXxmIkK4zKveweR0zkqtm3CjpjoTs+EeUB28NLC9pMaXbqdbgHyUGdoeqeOoGNGv82FhGq2R26zJ6zqcPKlga+PlfwFj2PoecAp34F71fXWZvzmLxC7Ca5/sI4hB2lW/daYwmWHnzjbMP8Qr6B3Re9FMvB49RPB7Dsw0ETd/qEcJdrnfyFV4s7RFl6Ey1Fj0LQlwpy362q5pfdi78l75Gdmqpk3wbkaOrewpfuWSYzgHpMk3QzKA7pYh4Z/iV2+emR73logNOrfdGoUV+nZkQYE+ik18U4QHXGLoOffVKx1eHZLJ1v6BG20OOZYvZ1bE46rWPklFU8eHbUmk4HRRcatoVM4cvMdlUmGvn4QIOvl7FKueXoI5XpfgopiVb4bgsr/CjlEtyOK92VP+PtR8+2IAy0Y/by/yz8WiVy9ibEjBgoB+1/x/YsqU1/ujee5h22kaOUIcqDk5CraKjvSSuR078ZWw+VXDCwMvtQay2zWVbYq0sZ6Bb3mZwIm78qMEdZfwiYUyTHucsqzbEmJ7PD2YLBcYrB1YH/BN7ujDt5f8ane1rlSI0HbQwLXcXY6vzPaJZMg2mTtFBoGPUd2KePC8A7PZyl29QtONoiUrmkU8r8f+1zQVs2N0zPQlxjLFBJBxrLLir9ee8wMNRz/24RLYTuTJcPzSz2EcEN/CB34OdvDA2AQyJgwBy6m/ZSLy3cSL0/mZDfKHsDPXaSrUgYIdxlE6t1VuDDyh69dGOUK1DGDmmaaEEdBzgkK6mO5JUNfkCxw8qCPx0lttBXd//bO0mIsCCUz5qMIbcq7cLrt1OGP1MQst2IWfcPMkos4jaMtGLBw6LPChy8gfyDlaIZ0L+9D2lxAUEDF/Y3GwTR9pCdg0mh+tK/R+brwTOoZp9CLBfs1q+AkFZTkGdUVjkLSdFcVwpMX9lOWd4lid6qycckSs+0ih0A4uKhNjJdF8xoWp7P2Tbic8KLeFX0WQ0ED2801JepVm+b1aHKqMBt+MFfkEkSZU93pvZGJaFsfF1rwKwDNs+dPV8soWCKS4teTVQjliIiIX4q6wtuYF5ergxlVzJbRYODjYD7qdUeSkq0qboLexRbtqSa7AQzyVo/kok0pYGsRgZZLvnrUYINlcIAljL7Py1mnI2Eg6oFtGFTvIkjYP/dQ71eJ2fs35NapVZS+e+DWbDp+LhxDQ6/TJgEwbSNw31P48MbiB4NdxKBqU04KUeeFV5sDBtDj7OcCfSrRx1T37O4UMb2ld+W370hU4V8YmFOYOq0HdCJr7QPK7TN1NxNenCJ+UxOy5mQnyORvrLqEj5EH7X0iTMH6XmINGQy7eV+aVIGk3tOsnwbcSDCYATZZT+ctzryivK+lZsoOvBoKE0K/R8KIUhMweYtySPjt5iuD0StIGRkEF4aKN+KdyyoMEbdJ5QapjgkU1sAX1QgbxayMTBjROzvctp8rIerNUYSKIw44Q7TLphSzN+GyWL7rJCsEaCLQ+V1iyRfaysZvthT6Uz6scCqHQ/a2LOfpWtAAZnxr6aGqNXYK4sA8Z8rGfyuWeynf6SeYQUXN+ZbASvNK/98P8zcRD3EinBK7jaqgc/Lh3XUnw0jYpABNkCcYTQF1LzmdSBU/xU6nfFkWDdir4yGuswqZgEU96iAuGabXbBMVs40INvHAKrCp3aX+rl+03QfByIUllDywblLdmKcgu7pw9Igb3xiyHGmve6x38zlhj99pCUgtXOZG95gL/AlBKJpKbHHQdA7AysEC2ZQrrvOt+KrhkO7iL4n7OLxNV6Gd/z0uMnbZNpDq1bgmczI73GNl0feRhNr6h9guP2sSdPWEFpKbMtD/aofYWsqh/VlsHQ2fRYMg+zimtveDJqrLJMBe34M2XfOWfscBqpJyOyBjXcgdO8uGLxTSzG7FQa0f/llnIlu4usGK7PT1ASeAX/eaHL7QfMIsI0v+m4WGCIUluPcwOiXQVTUHnvKql3UIVoipjbyZR3aRH2lX2PvC1W0Td5FeGQJbcXihN08idnWjo5GjqdgD4L0bUoX/uC7ptx20vC8maw50fzISuQE0hbURiWb1d2IISMPiqJzGRuKRFWeyvSCCYM+gNOIiLkmGtapjZGPpgDs9pqqlu2B79NTjq+tQekycW0c6s3ZNi9IVGys7xuFyUBJnWMyNdfGKiklnjDSLggKJYr9EfKJH18vitG6Vcd9gZFnZT2N4gYYYouhqt7AFWfUAAi8oHEpkgsPQNq+9YLYAaN7i0+OSdA0eKN3uA02zCKo/8Q/Znto7W4CJhdjMcoHB5nZfP29zuT7Im9kMFqOyAOdY8R2Ev29TcWzAMtv0YucfALiMWxS4psbozxL5m6kJwr4FMLCshK3z+UzMJb9Bq6opfJQsI/Z41Vioc6Q6rzFlwkIORSM3NjxIgBEZLTEIJoXMS3UD0YENNvi7852slZPTXlvFx8elDVG9gnNgPtVbzVdSDg3nikdBpuhAbKEYjUh02kGFCRbAiPHYnm91dsvb6GqPloyM7U9Eg07KjxH3RjiY450IkpSGaoogR7riiihKwUhiYZzDuxXGJh8ED7COzwA3c6GkGuGvl433zdbjfxuu4uF71D4pLS8Tkjdera6Zm12ILfFRFpr9AUOn4TT8iOdtXG3cVD+pChn3CZPnhQj3WrVSh25OmMyLMweVwk0Kc2lWEKpkMMDaifWbofY2Rqyd4d4RfIItaWhkEXYSgshF2UMuuw6xF0J56TxiMGprx/V15YCX92MIRetRwjA6d5FGjIhIKSkhbfav4E0eODQjP+eA2pc8nfRkCjKCUSeqd95bAW5OnPIsgW0HY1aJK2jg3pJA/FlZJoNRch4SaQ9Ka1uw2xjMQQV43JVEd76I60s+IAkh2c1U8OF3prdWOkIxoDdog1SA1YkVV0ua96GByFi54uTj7anG5wegq8HqbpbRN1c7OAVX47qfRBxF+M8UL3iuMUwOXAveFx4WRAfU5Ezeyxbx8Yr22YNeqwHAtwRolWDXJBHsaQLTr3Gi/nAeq57hO9XZAnjGmeZUINExMYWkNWJde+nHTYeivzNGkxG7xhIKG78xY1Oh+Z8nXVEArI1KvW1bLag4feapC2sS/yYCUgBoGxECVE44mvaILYQ9A0uu++/+cTWWaj10rw9uAYOXua7tIEtGnFD5WFJ7sNvLWxM4D+xnDu5JRoC2dR0SR8HYcKBWeRaympM++7GQhUTDpX+nwNfwYw4d107czTFijT7WpzkMq/rgPxT1hh52i93TNo5JqWk+du1EFZLb5WismW+IYE/qnpsdV0Xpkhvu4A0j056LF7JhO66SOQxEHKUWIylSWV7/t/aaHNqAHa37uJTzVKm/Xsk0Nn+/aDDfiZIZFGIhPSXffI+wHmvd+zXxQ6/WRsN0naTeGhMfdAcrCVG4z3fJq2nGIdYJyxD3HSwApiReNOdrzJnZctHQdeNGVAWutLOm3DRo/JdUyacWVh158w/v7F1Mqwabii7fPDQZKtMxhw7FTtL+VGYuOJ7d6qg2Vpfqer7NfL4b9X7tJH5jjmUKhxLuB1jOqBZMboF/xpa6jNpF9NQyLdC2oy1iGK2UDGxUj5Du/ufnvltHSRShjAizbILxY5NZXZq2ucvNh0L7HcjfryiyoDMqQ15GesJZ7u3FNEJhNkSULYHnHj0LFsQO3RnsQowW6DuQ1oI1a7w40dhvjVd9340seVjO6JTQU+c/K4QEsALlcUdE1jq+IQPkMzzpD5uDY4T1jYfQkvuNszPxcyBzIAuJFPli4s8FaPXM63qDpMGGm1nq+tjbzl6SrWznk4SdFrov0zvT5Z2wB29hZdgGG5Vh0sCvCTyeQePeTWYdMTBGbVYkoB8Qbzdpib5tlFsbrr7+7WdP9fDsbAgDofU71XgkE7zgz5Bi1jc/YCC+hAxRb36Gjg4uza3QRsBDJbTnBZFWL1+WOi/IZMZvwhBolNR6buBjpLRZLBefiN1oCvkpgx+bfTXzNMqCd82mcvCsQZ2bRLwtsfTj62uqUk7YJtXmvJJA39gCORvnqsqNSHGPQRVB7q7dxBhjzpz+CDo81ymecSHsNfxCDz5rfHb/3X98kiPkeCZ7WpWWgP18pZ1Sfa1dbHveGQ9dDNDLh6HEddkUqA5iaVycaVAdHrtOqkHxFAUCVqtwOI1dnHxJdkLULkkmQVeR40yMD9AGzR6xS84jjDAqXWnQc477+OR+tzfq9Stg3yxV3il+6XqRdPjcsONEQUjD7yD0pPnSoC6vXNYSklowYxqIpzTLTowYsal/SNqdJbi6PpOu0iDiBnL8E6/exIPmDswnoNUCn0yWvouv1zQPJNx42JxESycP6Lc5hQahhXNm52M8kEYazDV5V3NkJUQVI3azp5Dw4pSvPg1+eRMJ81j+AUsioygRjAtxbaK8vCesc/Tgzy2CUy8w3V1DNyrL0r0YyVTP/x2BsihrU1yZbqpbhwMq1y+XJZ55Vt6RMdkD5rGmNA2z3qz20NeHPvWqXUzA/vEVY0foAsDDYek89uCn2CjiMx0y2a1cmzRDPXfnry73u5McBVyKXhujlpwrlLn8mdtwHIEB/9ZgIHteHwK5DBWlLBwGugZpBekAkVvVfk+LF+87aKDfYIAfvc4mOlnW1lmd60kx4KJrPVAT6DcuzVVeFJWjwy1Dv6QghQ7wW8BBqHaC5kEu0TC8ts8XBNc7BRd9Igh7r9ToPJWvhFgsNREcHMVDwgDZXo7k4AKYB8WyHBkyvVocosPdhB2JT8mJ7T8H9bM6zFDkaflbIYR63f21kVg0x/nwoik1IQNG6kAn8AxhLCSZLSFThPdpCHOKwLBsmisSc1D1FPb4OSa3NEmvmGMPbHgoZuoYqsIEiORPNCyjqdhFGhB9Y5Zfo/gB7oiCrEoqI3c5UcGeHE627l8RPlXjL5ioG3HCvL9XlR/DhHAwzwr2js9/I39eGn1Zjpivi47Qt/KQ+/+gPLTcFfgA4RZb2bg+XPVsEfMcKzTZ2QjgBGjs4XvSULzAuBGvZw6bZT7Vj1ThQQ8uiqNmoSO7Hfb5n7r6E3haCkqii0ZmCDSWv7CmOMKcmT5ybjFc6QubpDzjqSsOt8mjMDfZga4cBv1UI+qEgQstYpZCPOlrEYHno+16ZPXi3EcKf+6D9Mnvt6aCwKiYdSEwgQUzL4AAAA=">
+
+            <div class="card-content">
+
+                <h3>Nagpur Oranges</h3>
+
+                <p>
+                    World famous juicy oranges from Nagpur.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse1.mm.bing.net/th/id/OIP.JiNPFmnw6qxFL4ANZ58S7gHaFj?pid=Api&P=0&h=180">
-            <h3>Ambazari Lake</h3>
-            <p>Beautiful lake and garden.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.5LTRf0kl2J5Pht6URqScOQHaFP?w=248&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Tarri Poha</h3>
+
+                <p>
+                    Popular spicy breakfast dish of Nagpur.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse3.mm.bing.net/th/id/OIP.nc9yZ-LmhxB24Ny_dv_x6QHaFj?pid=Api&P=0&h=180">
-            <h3>Pench National Park</h3>
-            <p>Wildlife safari destination.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.zm563oO4oAayF11gfUW7kAHaEK?w=277&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Saoji Cuisine</h3>
+
+                <p>
+                    Famous spicy Nagpur non-veg dishes.
+                </p>
+
+            </div>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- ACTIVITIES -->
-<section class="section">
-    <h2>Things to Do</h2>
-    <ul class="list">
-        <li>🍊 Taste famous Nagpur oranges</li>
-        <li>🕌 Visit religious sites</li>
-        <li>🌿 Explore wildlife parks</li>
-        <li>🛍 Local shopping</li>
-    </ul>
-</section>
+<!-- TESTIMONIALS -->
 
-<!-- INFO -->
-<section class="section alt">
-    <h2>Travel Info</h2>
-    <p><strong>Best Time:</strong> October to March</p>
-    <p><strong>How to Reach:</strong> Air, Rail, Road</p>
+<section class="section testimonials alt">
+
+    <div class="section-title">
+
+        <span>REVIEWS</span>
+
+        <h2>Traveler Reviews</h2>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="activity-card">
+
+            <p>
+                "Nagpur oranges were fresh and delicious."
+            </p>
+
+            <h3>- Rahul Sharma</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Pench safari experience was incredible."
+            </p>
+
+            <h3>- Sneha Patil</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Clean city with peaceful atmosphere."
+            </p>
+
+            <h3>- Amit Verma</h3>
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- FOOTER -->
+
 <footer class="footer">
-    <p>© 2026 Maharashtra Tourism</p>
+
+    <div class="footer-content">
+
+        <h2>MahaTour</h2>
+
+        <p>
+            Explore Nagpur Like Never Before
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-facebook"></i>
+
+            <i class="fa-brands fa-x-twitter"></i>
+
+            <i class="fa-brands fa-youtube"></i>
+
+        </div>
+
+    </div>
+
 </footer>
+
+<!-- TOP BUTTON -->
+
+<button id="topBtn">
+    ↑
+</button>
+
+<!-- SCRIPT -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+const topBtn =
+document.getElementById("topBtn");
+
+window.onscroll = function(){
+
+    if(document.documentElement.scrollTop > 300){
+
+        topBtn.style.display = "block";
+
+    }else{
+
+        topBtn.style.display = "none";
+    }
+
+};
+
+topBtn.onclick = function(){
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+};
+
+</script>
 
 </body>
 </html>

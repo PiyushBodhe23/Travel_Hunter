@@ -1,88 +1,596 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
 <title>Aurangabad - Maharashtra Tourism</title>
+
 <link rel="stylesheet" href="aurangabad.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+<!-- PREMIUM NAVBAR -->
+
 <nav class="navbar">
-    <h2 class="logo">MahaTour</h2>
-    <a href="index.html" class="back">← Back</a>
+
+    <a href="index.html" class="logo">
+
+        <i class="fa-solid fa-mountain-sun"></i>
+
+        <span>MahaTour</span>
+
+    </a>
+
+    <div class="nav-links">
+
+        <a href="#about">About</a>
+
+        <a href="#places">Places</a>
+
+        <a href="#activities">Activities</a>
+
+        <a href="#travel">Travel Info</a>
+
+    </div>
+
+    <a href="index.html" class="back-btn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back
+
+    </a>
+
 </nav>
 
 <!-- HERO -->
+
 <header class="hero">
-    <div class="hero-content">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content" data-aos="fade-up">
+
+        <span class="hero-tag">
+
+            🏛 UNESCO Heritage Destination
+
+        </span>
+
         <h1>Aurangabad</h1>
-        <p>Gateway to Ajanta & Ellora Caves</p>
+
+        <p>
+            Gateway To Ajanta & Ellora Caves
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#places" class="btn">
+                Explore Aurangabad
+            </a>
+
+            <a href="#travel" class="btn secondary-btn">
+                Travel Guide
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h3>2M+</h3>
+                <p>Visitors Yearly</p>
+            </div>
+
+            <div>
+                <h3>4.9</h3>
+                <p>Tourist Rating</p>
+            </div>
+
+            <div>
+                <h3>30+</h3>
+                <p>Historic Sites</p>
+            </div>
+
+        </div>
+
     </div>
+
 </header>
 
 <!-- ABOUT -->
-<section class="section">
-    <h2>About Aurangabad</h2>
-    <p>
-        Aurangabad is a historic city known for its rich Mughal heritage and
-        world-famous UNESCO sites like Ajanta and Ellora caves. It is one of the
-        most culturally significant cities in Maharashtra.
-    </p>
+
+<section id="about" class="section">
+
+    <div class="section-title">
+
+        <span>ABOUT CITY</span>
+
+        <h2>Discover Aurangabad</h2>
+
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <p>
+                Aurangabad is one of Maharashtra's most
+                historic and culturally rich cities.
+            </p>
+
+            <p>
+                Famous for Ajanta and Ellora caves,
+                Mughal monuments and ancient heritage,
+                the city attracts tourists from around
+                the world.
+            </p>
+
+            <div class="info-cards">
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span>Aurangabad, Maharashtra</span>
+
+                </div>
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-landmark"></i>
+
+                    <span>UNESCO Sites</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1605649487212-47bdab064df7"
+            alt="Aurangabad City">
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- PLACES -->
-<section class="section alt">
-    <h2>Top Places to Visit</h2>
+
+<section id="places" class="section alt">
+
+    <div class="section-title">
+
+        <span>TOP DESTINATIONS</span>
+
+        <h2>Places To Visit</h2>
+
+    </div>
+
+    <div class="grid" data-aos="fade-up">
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse3.mm.bing.net/th/id/OIP.4-IiF1FMMtjytKAKhVmf8gHaE8?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Ajanta</span>
+
+                    <span>⭐ 5.0</span>
+
+                </div>
+
+                <h3>Ajanta Caves</h3>
+
+                <p>
+                    Ancient Buddhist caves famous
+                    for paintings and sculptures.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://thumbs.dreamstime.com/z/ellora-caves-stone-carved-hindu-kailasa-temple-cave-no-india-archaeological-site-km-north-west-city-aurangabad-43608577.jpg">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Ellora</span>
+
+                    <span>⭐ 5.0</span>
+
+                </div>
+
+                <h3>Ellora Caves</h3>
+
+                <p>
+                    Rock-cut caves with Hindu,
+                    Buddhist and Jain temples.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse4.mm.bing.net/th/id/OIP.2UK7S7qRfPnRWu7f5T6xMAHaE9?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 City Center</span>
+
+                    <span>⭐ 4.8</span>
+
+                </div>
+
+                <h3>Bibi Ka Maqbara</h3>
+
+                <p>
+                    Famous Mughal monument known
+                    as Mini Taj Mahal.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACTIVITIES -->
+
+<section id="activities" class="section">
+
+    <div class="section-title">
+
+        <span>EXPERIENCES</span>
+
+        <h2>Things To Do</h2>
+
+    </div>
+
+    <div class="activities-grid">
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-landmark"></i>
+
+            <h3>Heritage Tours</h3>
+
+            <p>
+                Explore ancient monuments and caves.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-camera"></i>
+
+            <h3>Photography</h3>
+
+            <p>
+                Capture historic architecture and art.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-mosque"></i>
+
+            <h3>Mughal Architecture</h3>
+
+            <p>
+                Experience beautiful Mughal structures.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-bowl-food"></i>
+
+            <h3>Mughlai Cuisine</h3>
+
+            <p>
+                Taste Naan Qalia and local dishes.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRAVEL INFO -->
+
+<section id="travel" class="section alt">
+
+    <div class="section-title">
+
+        <span>TRAVEL GUIDE</span>
+
+        <h2>Essential Information</h2>
+
+    </div>
+
+    <div class="travel-grid">
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <h3>Best Time</h3>
+
+            <p>
+                October to March
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-plane"></i>
+
+            <h3>How To Reach</h3>
+
+            <p>
+                Air, Railway and Road
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-utensils"></i>
+
+            <h3>Famous Food</h3>
+
+            <p>
+                Naan Qalia & Mughlai Cuisine
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOD -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span>LOCAL FOOD</span>
+
+        <h2>Famous Foods Of Aurangabad</h2>
+
+    </div>
 
     <div class="grid">
 
         <div class="card">
-            <img src="https://tse3.mm.bing.net/th/id/OIP.4-IiF1FMMtjytKAKhVmf8gHaE8?pid=Api&P=0&h=180">
-            <h3>Ajanta Caves</h3>
-            <p>Ancient Buddhist caves with paintings.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.meU8l2mjmxO1uVT1tR5zHwHaD4?w=321&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Naan Qalia</h3>
+
+                <p>
+                    Traditional Mughlai dish famous in Aurangabad.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://thumbs.dreamstime.com/z/ellora-caves-stone-carved-hindu-kailasa-temple-cave-no-india-archaeological-site-km-north-west-city-aurangabad-43608577.jpg">
-            <h3>Ellora Caves</h3>
-            <p>Rock-cut temples including Kailasa temple.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.Yw0kF41mmQMimAivFgOxswHaHa?w=183&h=183&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Biryani</h3>
+
+                <p>
+                    Rich Mughlai flavored rice dish.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.2UK7S7qRfPnRWu7f5T6xMAHaE9?pid=Api&P=0&h=180">
-            <h3>Bibi Ka Maqbara</h3>
-            <p>Mini Taj Mahal of the Deccan.</p>
+
+            <img src="data:image/webp;base64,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">
+
+            <div class="card-content">
+
+                <h3>Vada Pav</h3>
+
+                <p>
+                    Popular Maharashtrian street snack.
+                </p>
+
+            </div>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- ACTIVITIES -->
-<section class="section">
-    <h2>Things to Do</h2>
-    <ul class="list">
-        <li>🏛 Explore historical monuments</li>
-        <li>📸 Photography at heritage sites</li>
-        <li>🕌 Visit Mughal architecture</li>
-        <li>🍛 Try local Mughlai cuisine</li>
-    </ul>
-</section>
+<!-- TESTIMONIALS -->
 
-<!-- INFO -->
-<section class="section alt">
-    <h2>Travel Info</h2>
-    <p><strong>Best Time:</strong> October - March</p>
-    <p><strong>How to Reach:</strong> By air, train, or road</p>
-    <p><strong>Famous Food:</strong> Naan Qalia, Mughlai dishes</p>
+<section class="section testimonials alt">
+
+    <div class="section-title">
+
+        <span>REVIEWS</span>
+
+        <h2>Traveler Reviews</h2>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="activity-card">
+
+            <p>
+                "Ajanta caves were breathtaking and historic."
+            </p>
+
+            <h3>- Rahul Sharma</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "The architecture and carvings are unbelievable."
+            </p>
+
+            <h3>- Sneha Patil</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Perfect place for history and photography lovers."
+            </p>
+
+            <h3>- Amit Verma</h3>
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- FOOTER -->
+
 <footer class="footer">
-    <p>© 2026 Maharashtra Tourism</p>
+
+    <div class="footer-content">
+
+        <h2>MahaTour</h2>
+
+        <p>
+            Explore Aurangabad Like Never Before
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-facebook"></i>
+
+            <i class="fa-brands fa-x-twitter"></i>
+
+            <i class="fa-brands fa-youtube"></i>
+
+        </div>
+
+    </div>
+
 </footer>
+
+<!-- TOP BUTTON -->
+
+<button id="topBtn">
+    ↑
+</button>
+
+<!-- SCRIPT -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+const topBtn =
+document.getElementById("topBtn");
+
+window.onscroll = function(){
+
+    if(document.documentElement.scrollTop > 300){
+
+        topBtn.style.display = "block";
+
+    }else{
+
+        topBtn.style.display = "none";
+    }
+
+};
+
+topBtn.onclick = function(){
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+};
+
+</script>
 
 </body>
 </html>

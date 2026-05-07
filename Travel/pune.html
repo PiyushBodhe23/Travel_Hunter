@@ -1,87 +1,595 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
 <title>Pune - Maharashtra Tourism</title>
+
 <link rel="stylesheet" href="pune.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+<!-- PREMIUM NAVBAR -->
+
 <nav class="navbar">
-    <h2 class="logo">MahaTour</h2>
-    <a href="index.html" class="back">← Back</a>
+
+    <a href="index.html" class="logo">
+
+        <i class="fa-solid fa-mountain-sun"></i>
+
+        <span>MahaTour</span>
+
+    </a>
+
+    <div class="nav-links">
+
+        <a href="#about">About</a>
+
+        <a href="#places">Places</a>
+
+        <a href="#activities">Activities</a>
+
+        <a href="#travel">Travel Info</a>
+
+    </div>
+
+    <a href="index.html" class="back-btn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back
+
+    </a>
+
 </nav>
 
 <!-- HERO -->
+
 <header class="hero">
-    <div class="hero-content">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content" data-aos="fade-up">
+
+        <span class="hero-tag">
+
+            🎓 Cultural & Educational Hub
+
+        </span>
+
         <h1>Pune</h1>
-        <p>Oxford of the East</p>
+
+        <p>
+            Oxford Of The East
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#places" class="btn">
+                Explore Pune
+            </a>
+
+            <a href="#travel" class="btn secondary-btn">
+                Travel Guide
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h3>7M+</h3>
+                <p>Population</p>
+            </div>
+
+            <div>
+                <h3>4.8</h3>
+                <p>Tourist Rating</p>
+            </div>
+
+            <div>
+                <h3>80+</h3>
+                <p>Attractions</p>
+            </div>
+
+        </div>
+
     </div>
+
 </header>
 
 <!-- ABOUT -->
-<section class="section">
-    <h2>About Pune</h2>
-    <p>
-        Pune is a vibrant city known for its educational institutions,
-        historical significance, and modern lifestyle. It blends tradition
-        with technology and culture.
-    </p>
+
+<section id="about" class="section">
+
+    <div class="section-title">
+
+        <span>ABOUT CITY</span>
+
+        <h2>Discover Pune</h2>
+
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <p>
+                Pune is one of Maharashtra's most vibrant cities,
+                known for education, IT industry, culture and history.
+            </p>
+
+            <p>
+                From historical forts and palaces to modern cafes
+                and nightlife, Pune perfectly blends tradition
+                with modern lifestyle.
+            </p>
+
+            <div class="info-cards">
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span>Pune, Maharashtra</span>
+
+                </div>
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-cloud-sun"></i>
+
+                    <span>Cool Weather</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1597047084897-51e81819a499"
+            alt="Pune City">
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- PLACES -->
-<section class="section alt">
-    <h2>Top Places to Visit</h2>
+
+<section id="places" class="section alt">
+
+    <div class="section-title">
+
+        <span>TOP DESTINATIONS</span>
+
+        <h2>Places To Visit</h2>
+
+    </div>
+
+    <div class="grid" data-aos="fade-up">
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://thumbs.dreamstime.com/b/historical-shaniwar-wada-palace-pune-maharastra-india-garden-shaniwarwada-fortification-city-maharashtra-built-163963152.jpg">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Pune City</span>
+
+                    <span>⭐ 4.9</span>
+
+                </div>
+
+                <h3>Shaniwar Wada</h3>
+
+                <p>
+                    Historic fort and residence
+                    of the Peshwas.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.wh_-gHtfrY5_XVAwEHu8gwHaFj?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Sinhagad</span>
+
+                    <span>⭐ 5.0</span>
+
+                </div>
+
+                <h3>Sinhagad Fort</h3>
+
+                <p>
+                    Famous trekking destination
+                    with scenic views.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse4.mm.bing.net/th/id/OIP.T4YQTY2swg9HmNP0L7AQ_AHaEH?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Yerwada</span>
+
+                    <span>⭐ 4.8</span>
+
+                </div>
+
+                <h3>Aga Khan Palace</h3>
+
+                <p>
+                    Historical monument and museum
+                    linked to Mahatma Gandhi.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACTIVITIES -->
+
+<section id="activities" class="section">
+
+    <div class="section-title">
+
+        <span>EXPERIENCES</span>
+
+        <h2>Things To Do</h2>
+
+    </div>
+
+    <div class="activities-grid">
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-mug-hot"></i>
+
+            <h3>Cafe Culture</h3>
+
+            <p>
+                Explore modern cafes and hangout spots.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-mountain"></i>
+
+            <h3>Fort Trekking</h3>
+
+            <p>
+                Trek scenic forts around Pune.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <h3>Campus Tours</h3>
+
+            <p>
+                Visit famous universities and institutes.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-bowl-food"></i>
+
+            <h3>Street Food</h3>
+
+            <p>
+                Taste Misal Pav and Pune snacks.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRAVEL INFO -->
+
+<section id="travel" class="section alt">
+
+    <div class="section-title">
+
+        <span>TRAVEL GUIDE</span>
+
+        <h2>Essential Information</h2>
+
+    </div>
+
+    <div class="travel-grid">
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <h3>Best Time</h3>
+
+            <p>
+                October to February
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-train"></i>
+
+            <h3>How To Reach</h3>
+
+            <p>
+                Road, Rail and Airport
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-hotel"></i>
+
+            <h3>Stay</h3>
+
+            <p>
+                Luxury hotels and budget stays
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOD -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span>LOCAL FOOD</span>
+
+        <h2>Famous Foods Of Pune</h2>
+
+    </div>
 
     <div class="grid">
 
         <div class="card">
-            <img src="https://thumbs.dreamstime.com/b/historical-shaniwar-wada-palace-pune-maharastra-india-garden-shaniwarwada-fortification-city-maharashtra-built-163963152.jpg">
-            <h3>Shaniwar Wada</h3>
-            <p>Historic fort of Peshwas.</p>
+
+            <img src="https://images.news18.com/ibnlive/uploads/2021/10/misal-pav-16331773104x3.">
+
+            <div class="card-content">
+
+                <h3>Misal Pav</h3>
+
+                <p>
+                    Pune's spicy and famous breakfast dish.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse1.mm.bing.net/th/id/OIP.wh_-gHtfrY5_XVAwEHu8gwHaFj?pid=Api&P=0&h=180">
-            <h3>Sinhagad Fort</h3>
-            <p>Popular trekking destination.</p>
+
+            <img src="data:image/webp;base64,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">
+
+            <div class="card-content">
+
+                <h3>Vada Pav</h3>
+
+                <p>
+                    Maharashtra's iconic street food.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse4.mm.bing.net/th/id/OIP.T4YQTY2swg9HmNP0L7AQ_AHaEH?pid=Api&P=0&h=180">
-            <h3>Aga Khan Palace</h3>
-            <p>Historical landmark and museum.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.Skpg5Uw2CF7-CB_0iy0qIwHaE8?w=234&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Puran Poli</h3>
+
+                <p>
+                    Traditional sweet dish loved in Pune.
+                </p>
+
+            </div>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- ACTIVITIES -->
-<section class="section">
-    <h2>Things to Do</h2>
-    <ul class="list">
-        <li>☕ Visit cafes & hangout spots</li>
-        <li>🏰 Explore forts</li>
-        <li>🎓 Campus tours</li>
-        <li>🍛 Try Pune street food</li>
-    </ul>
-</section>
+<!-- TESTIMONIALS -->
 
-<!-- INFO -->
-<section class="section alt">
-    <h2>Travel Info</h2>
-    <p><strong>Best Time:</strong> October to February</p>
-    <p><strong>How to Reach:</strong> Road, Rail, Airport</p>
+<section class="section testimonials alt">
+
+    <div class="section-title">
+
+        <span>REVIEWS</span>
+
+        <h2>Traveler Reviews</h2>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="activity-card">
+
+            <p>
+                "Pune has the perfect mix of culture and modern life."
+            </p>
+
+            <h3>- Rahul Patil</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Sinhagad trek during monsoon was unforgettable."
+            </p>
+
+            <h3>- Sneha Sharma</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Loved Pune's cafes and food streets."
+            </p>
+
+            <h3>- Amit Verma</h3>
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- FOOTER -->
+
 <footer class="footer">
-    <p>© 2026 Maharashtra Tourism</p>
+
+    <div class="footer-content">
+
+        <h2>MahaTour</h2>
+
+        <p>
+            Explore Pune Like Never Before
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-facebook"></i>
+
+            <i class="fa-brands fa-x-twitter"></i>
+
+            <i class="fa-brands fa-youtube"></i>
+
+        </div>
+
+    </div>
+
 </footer>
+
+<!-- TOP BUTTON -->
+
+<button id="topBtn">
+    ↑
+</button>
+
+<!-- SCRIPT -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+const topBtn =
+document.getElementById("topBtn");
+
+window.onscroll = function(){
+
+    if(document.documentElement.scrollTop > 300){
+
+        topBtn.style.display = "block";
+
+    }else{
+
+        topBtn.style.display = "none";
+    }
+
+};
+
+topBtn.onclick = function(){
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+};
+
+</script>
 
 </body>
 </html>

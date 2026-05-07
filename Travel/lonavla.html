@@ -1,87 +1,596 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
 <title>Lonavala - Maharashtra Tourism</title>
+
 <link rel="stylesheet" href="lonavla.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
 </head>
 
 <body>
 
-<!-- NAVBAR -->
+<!-- PREMIUM NAVBAR -->
+
 <nav class="navbar">
-    <h2 class="logo">MahaTour</h2>
-    <a href="index.html" class="back">← Back</a>
+
+    <a href="index.html" class="logo">
+
+        <i class="fa-solid fa-mountain-sun"></i>
+
+        <span>MahaTour</span>
+
+    </a>
+
+    <div class="nav-links">
+
+        <a href="#about">About</a>
+
+        <a href="#places">Places</a>
+
+        <a href="#activities">Activities</a>
+
+        <a href="#travel">Travel Info</a>
+
+    </div>
+
+    <a href="index.html" class="back-btn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back
+
+    </a>
+
 </nav>
 
 <!-- HERO -->
+
 <header class="hero">
-    <div class="hero-content">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content" data-aos="fade-up">
+
+        <span class="hero-tag">
+
+            🌧 Famous Hill Station Of Maharashtra
+
+        </span>
+
         <h1>Lonavala</h1>
-        <p>Misty Hills & Scenic Views</p>
+
+        <p>
+            Misty Hills & Scenic Views
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#places" class="btn">
+                Explore Lonavala
+            </a>
+
+            <a href="#travel" class="btn secondary-btn">
+                Travel Guide
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h3>5M+</h3>
+                <p>Visitors Yearly</p>
+            </div>
+
+            <div>
+                <h3>4.9</h3>
+                <p>Tourist Rating</p>
+            </div>
+
+            <div>
+                <h3>20+</h3>
+                <p>Nature Spots</p>
+            </div>
+
+        </div>
+
     </div>
+
 </header>
 
 <!-- ABOUT -->
-<section class="section">
-    <h2>About Lonavala</h2>
-    <p>
-        Lonavala is a famous hill station in Maharashtra known for its
-        green valleys, waterfalls, and cool climate. It is a perfect
-        getaway during monsoon and weekends.
-    </p>
+
+<section id="about" class="section">
+
+    <div class="section-title">
+
+        <span>ABOUT HILL STATION</span>
+
+        <h2>Discover Lonavala</h2>
+
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <p>
+                Lonavala is one of Maharashtra's most
+                beautiful hill stations famous for
+                waterfalls, valleys and cool weather.
+            </p>
+
+            <p>
+                Located between Mumbai and Pune,
+                it becomes a paradise during monsoon
+                with greenery, clouds and scenic roads.
+            </p>
+
+            <div class="info-cards">
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span>Lonavala, Maharashtra</span>
+
+                </div>
+
+                <div class="mini-card">
+
+                    <i class="fa-solid fa-cloud-rain"></i>
+
+                    <span>Monsoon Paradise</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+            alt="Lonavala Hills">
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- PLACES -->
-<section class="section alt">
-    <h2>Top Places to Visit</h2>
+
+<section id="places" class="section alt">
+
+    <div class="section-title">
+
+        <span>TOP DESTINATIONS</span>
+
+        <h2>Places To Visit</h2>
+
+    </div>
+
+    <div class="grid" data-aos="fade-up">
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.HPx2ijyiCPGv_ZQyg7hJpgHaEK?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Lion's Point</span>
+
+                    <span>⭐ 5.0</span>
+
+                </div>
+
+                <h3>Lion's Point</h3>
+
+                <p>
+                    Amazing valley viewpoint perfect
+                    for sunrise and sunset photography.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse2.mm.bing.net/th/id/OIP.js8xF5G5Tjeg04scbIGQrQHaE_?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Bhushi Area</span>
+
+                    <span>⭐ 4.9</span>
+
+                </div>
+
+                <h3>Bhushi Dam</h3>
+
+                <p>
+                    Famous monsoon attraction with
+                    flowing water and scenic beauty.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CARD -->
+
+        <div class="card">
+
+            <div class="image-overlay"></div>
+
+            <img src="https://tse2.mm.bing.net/th/id/OIP.L4Nt35dgOXosf2sFD6bqGwHaEK?pid=Api&P=0&h=180">
+
+            <div class="card-content">
+
+                <div class="card-top">
+
+                    <span>📍 Karla</span>
+
+                    <span>⭐ 4.8</span>
+
+                </div>
+
+                <h3>Karla Caves</h3>
+
+                <p>
+                    Ancient Buddhist rock-cut caves
+                    with historic architecture.
+                </p>
+
+                <button class="visit-btn">
+                    Explore
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ACTIVITIES -->
+
+<section id="activities" class="section">
+
+    <div class="section-title">
+
+        <span>EXPERIENCES</span>
+
+        <h2>Things To Do</h2>
+
+    </div>
+
+    <div class="activities-grid">
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-person-hiking"></i>
+
+            <h3>Trekking</h3>
+
+            <p>
+                Explore mountain trails and hiking spots.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-cloud-showers-heavy"></i>
+
+            <h3>Waterfalls</h3>
+
+            <p>
+                Enjoy beautiful waterfalls during monsoon.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-camera"></i>
+
+            <h3>Photography</h3>
+
+            <p>
+                Capture scenic valleys and viewpoints.
+            </p>
+
+        </div>
+
+        <div class="activity-card">
+
+            <i class="fa-solid fa-candy-cane"></i>
+
+            <h3>Lonavala Chikki</h3>
+
+            <p>
+                Taste the famous sweet snack of Lonavala.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TRAVEL INFO -->
+
+<section id="travel" class="section alt">
+
+    <div class="section-title">
+
+        <span>TRAVEL GUIDE</span>
+
+        <h2>Essential Information</h2>
+
+    </div>
+
+    <div class="travel-grid">
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-calendar-days"></i>
+
+            <h3>Best Time</h3>
+
+            <p>
+                June to September
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-train"></i>
+
+            <h3>How To Reach</h3>
+
+            <p>
+                Road & Railway from Mumbai/Pune
+            </p>
+
+        </div>
+
+        <div class="travel-box">
+
+            <i class="fa-solid fa-hotel"></i>
+
+            <h3>Stay</h3>
+
+            <p>
+                Resorts, villas and mountain stays
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOD -->
+
+<section class="section">
+
+    <div class="section-title">
+
+        <span>LOCAL FOOD</span>
+
+        <h2>Famous Foods Of Lonavala</h2>
+
+    </div>
 
     <div class="grid">
 
         <div class="card">
-            <img src="https://tse1.mm.bing.net/th/id/OIP.HPx2ijyiCPGv_ZQyg7hJpgHaEK?pid=Api&P=0&h=180">
-            <h3>Lion's Point</h3>
-            <p>Best spot for sunrise and valley view.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.O3kqRvpejaiDs_9zeuds8QHaGw?w=190&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Chikki</h3>
+
+                <p>
+                    Famous crunchy sweet snack of Lonavala.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse2.mm.bing.net/th/id/OIP.js8xF5G5Tjeg04scbIGQrQHaE_?pid=Api&P=0&h=180">
-            <h3>Bhushi Dam</h3>
-            <p>Popular monsoon destination.</p>
+
+            <img src="https://th.bing.com/th/id/OIP.iUU8bgMBD95yK802-7_NQQHaF7?w=238&h=190&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Vada Pav</h3>
+
+                <p>
+                    Popular Maharashtrian street food.
+                </p>
+
+            </div>
+
         </div>
 
         <div class="card">
-            <img src="https://tse2.mm.bing.net/th/id/OIP.L4Nt35dgOXosf2sFD6bqGwHaEK?pid=Api&P=0&h=180">
-            <h3>Karla Caves</h3>
-            <p>Ancient Buddhist rock-cut caves.</p>
+
+            <img src="https://tse2.mm.bing.net/th/id/OIP.pqWxMXOBg4kS8jeooj2n8QHaEJ?rs=1&pid=ImgDetMain&o=7&rm=3">
+
+            <div class="card-content">
+
+                <h3>Hot Tea</h3>
+
+                <p>
+                    Enjoy tea with mountain weather and rain.
+                </p>
+
+            </div>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- ACTIVITIES -->
-<section class="section">
-    <h2>Things to Do</h2>
-    <ul class="list">
-        <li>🌄 Trekking & hiking</li>
-        <li>🌧 Enjoy monsoon waterfalls</li>
-        <li>📸 Photography at viewpoints</li>
-        <li>🍬 Try famous Lonavala chikki</li>
-    </ul>
-</section>
+<!-- TESTIMONIALS -->
 
-<!-- INFO -->
-<section class="section alt">
-    <h2>Travel Info</h2>
-    <p><strong>Best Time:</strong> June to September (monsoon)</p>
-    <p><strong>How to Reach:</strong> Road & railway from Mumbai/Pune</p>
+<section class="section testimonials alt">
+
+    <div class="section-title">
+
+        <span>REVIEWS</span>
+
+        <h2>Traveler Reviews</h2>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="activity-card">
+
+            <p>
+                "The monsoon views in Lonavala were unreal."
+            </p>
+
+            <h3>- Rahul Sharma</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Bhushi Dam and Lion's Point were amazing."
+            </p>
+
+            <h3>- Sneha Patil</h3>
+
+        </div>
+
+        <div class="activity-card">
+
+            <p>
+                "Perfect weekend getaway near Mumbai and Pune."
+            </p>
+
+            <h3>- Amit Verma</h3>
+
+        </div>
+
+    </div>
+
 </section>
 
 <!-- FOOTER -->
+
 <footer class="footer">
-    <p>© 2026 Maharashtra Tourism</p>
+
+    <div class="footer-content">
+
+        <h2>MahaTour</h2>
+
+        <p>
+            Explore Lonavala Like Never Before
+        </p>
+
+        <div class="social-icons">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-facebook"></i>
+
+            <i class="fa-brands fa-x-twitter"></i>
+
+            <i class="fa-brands fa-youtube"></i>
+
+        </div>
+
+    </div>
+
 </footer>
+
+<!-- TOP BUTTON -->
+
+<button id="topBtn">
+    ↑
+</button>
+
+<!-- SCRIPT -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+const topBtn =
+document.getElementById("topBtn");
+
+window.onscroll = function(){
+
+    if(document.documentElement.scrollTop > 300){
+
+        topBtn.style.display = "block";
+
+    }else{
+
+        topBtn.style.display = "none";
+    }
+
+};
+
+topBtn.onclick = function(){
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+};
+
+</script>
 
 </body>
 </html>
